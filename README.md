@@ -1,5 +1,7 @@
 # tum-moodle-archive
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 A Chrome/Edge extension (Manifest V3) that scans your own TUM Moodle courses and saves the files to local folders, organised by semester, course, and category.
 
 I built it because clicking through every course to download lecture slides, exercises, and solutions one by one is tedious, and I wanted a clean local copy of my study material that mirrors how Moodle is structured.
